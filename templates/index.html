@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Binding of Isaac</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="text-outline text-glow">The Binding of Isaac</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Про гру</a></li>
+                <li><a href="#characters">Персонажі</a></li>
+                <li><a href="#items">Предмети</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2 class="highlight-underline text-highlight">Про гру</h2>
+            <div class="game-info">
+                <img src="https://media.tenor.com/BGz04lUC4KcAAAAi/the-binding-of-isaac.gif" alt="The Binding of Isaac Обкладинка" class="cover-image">
+                <p>«The Binding of Isaac» — тьмяний, але магічний рогалик-данжен-кроулер. Ви берете на себе роль Айзека (і часом інших персонажів), досліджуєте випадково згенеровані підземелля, знаходите предмети з унікальними ефектами, стикаєтесь із монстрами та приймаєте непрості рішення. Гра поєднує складність, випадковість і темну атмосферу з купою прихованих механік.</p>
+            </div>
+        </section>
+
+        <section id="characters">
+            <h2 class="highlight-underline text-highlight">Головні Персонажі</h2>
+            <input type="text" id="searchBox" placeholder="Пошук персонажів або предметів...">
+            <div class="character-grid">
+                <div class="character-card" data-stats="HP: 3, Speed: 1.0, Damage: 3.5, Tears: 2.73" data-description="Стартовий персонаж. Збалансовані характеристики роблять його універсальним вибором для вивчення механік гри.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914256622916/54DBBEE01A863973CA67897D34624E1EE032A37B/" alt="Айзек">
+                    <h3 class="text-highlight">Айзек</h3>
+                    <p>Збалансований та надійний</p>
+                </div>
+                <div class="character-card" data-stats="HP: 4, Speed: 0.85, Damage: 3.5, Tears: 2.73" data-description="Сильна витривалість: починає з додатковими серцями та предметом, що відновлює здоров'я. Ідеальна для новачків, які люблять виживати довше.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914256759873/7027FDFEF00DDE08989EC5F538A31D90B7C21FD9/" alt="Магдалина">
+                    <h3 class="text-highlight">Магдалина</h3>
+                    <p>Багато життів, повільніша рухливість</p>
+                </div>
+                <div class="character-card" data-stats="HP: 2, Speed: 1.3, Damage: 3.5, Tears: 2.73, Luck: +1" data-description="Швидкий і щасливий: має високий показник руху та удачу, що підвищує шанси на корисні знахідки, але менше здоров'я.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914256812915/2397B372288AA548E5114F67480C1F517D52C45D/" alt="Каїн">
+                    <h3 class="text-highlight">Каїн</h3>
+                    <p>Швидкий та вдачливий</p>
+                </div>
+                 <div class="character-card"  data-stats="HP: 1, Speed: 1.0, Damage: 4.72, Tears: 2.73, Luck: 0" data-description="Юда — персонаж з високим уроном, але малою витривалістю. Відмінно підходить для ризикованого стилю гри з диявольськими угодами.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914259626750/168314033C32FDE1DD8F741B8771D8686AE6965D/"alt="Юда">
+                    <h3 class="text-highlight">Юда</h3>
+                    <p>Високий урон, низьке HP</p>
+                </div>
+                <div class="character-card" data-stats="HP: 3(Blue), Speed: 1.1, Damage: 3.67, Tears: 2.73, Luck: 0" data-description="Блю бейебі — унікальний персонаж, що використовує сині серця замість червоних. Має власні особливості взаємодії з предметами.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914260477756/DE51DE5DFA598BC0BAF778588EAE19A06F4BC20A/" alt="Синє дитя">
+                    <h3 class="text-highlight">Блю бейбі</h3>
+                    <p>Не звичайні серця, унікальна взаємодія</p>
+                </div>
+                 <div class="character-card" data-stats="HP: 2, Speed: 1.23, Damage: 2.62, Tears: 2.73, Luck: 0" data-description="Єва — персонаж із механікою, що винагороджує гру в низькому здоров'ї: отримуючи мало сердець, вона отримує потужніші ефекти та бонуси.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914260846142/75A8259975131CBE6B8A0295AD7EB8C1485EF97C/" alt="Єва">
+                    <h3 class="text-highlight">Єва</h3>
+                    <p>Сильні бонуси при низькому HP</p>
+                </div>
+                <div class="character-card" data-stats="HP: 3, Speed: 1.1, Damage: 3.5, Tears: 2.50, Luck: 0" data-description="Самсон отримує бонуси за кожного вбитого ворога в кімнаті: його шкала пошкоджень зростає під час бою, що робить його небезпечним у тривалих сутичках.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914263022770/8A5CDAAEF4BFD22ABC306B696061E6038DE2FE56/" alt="Самсон">
+                    <h3 class="text-highlight">Самсон</h3>
+                    <p>Наражається під час бою, зростає урон</p>
+                </div>    
+                <div class="character-card" data-stats="HP: 3, Speed: 1, Damage: 3.5, Tears: 2.73, Luck: -1" data-description="    Если Лазарь умрёт, он возродится Лазарем Воскресшим.
+    У Лазаря начальная удача равна не 0, а −1, что меньше, чем у всех остальных персонажей, кроме ХранительХранителя, добавленного в Afterbirth — его удача равна −2.">
+                    <img src="https://images.steamusercontent.com/ugc/317873914263067129/6DEA8D77F031B1C4AFB648551C8480EB609B668B/" alt="Каїн">
+                    <h3 class="text-highlight">Лазарь</h3>
+                    <p>Високий урон але менше хп</p>
+                </div>  
+                <div class="character-card" data-stats="HP: 3(black), Speed: 1.25, Damage: 3.5, Tears: 5.25 =(3.5*1.5)" data-description="Его особенность заключается в том, что изначально он имеет демонические крылья, позволяющие ему летать,и поток крови, схожий с СераСерой, но ограниченный по дальности выстрела. Эти способности не считаются за артефакты, и потому исчезнут, если Азазель погибнет и воскреснет в другом облике. У Азазеля также изначально нет красных сердец, и вместо них — три чёрных, однако, это не мешает ему подбирать артефакты или применять расходники, добавляющие контейнеры здоровья. Кроме того, у него с самого начала есть карта  Шут">
+                    <img src="https://images.steamusercontent.com/ugc/317873914263195801/F57A930AE7AAA4A56F723197A7AF5470667B9D0D/" alt="Айзек">
+                    <h3 class="text-highlight">Азазель</h3>
+                    <p>Анскилище</p>
+                </div>
+                <div class="character-card" data-stats="HP: ?, Speed: 1.0, Damage: 3.5, Tears: 6.5" data-description="Постоянно меняет свой облик, в выборе персонажа не показывает ни количество сердец, ни скорость, ни силу атаки и имеет ограниченное количество использований (подробнее ниже). При появлении в основном имеет карту Таро или пилюлю, брелок, один активируемый и пассивный артефакт">
+                    <img src="https://images.steamusercontent.com/ugc/317873914263250251/2DF227F20DA7548E9CCE09141C0A1B0C4A33C0D8/" alt="Айзек">
+                    <h3 class="text-highlight">Еден</h3>
+                    <p>КЛАСНИЙ </p>
+                </div>
+                <div class="character-card" data-stats="HP: 3, Speed: 1.0, Damage: 3.5, Tears: 2.73" data-description="Внешне выглядит как призрак, появляющийся после смерти персонажа. Он не имеет никакого здоровья и не может его получить, то есть будет всегда умирать от одного удара. Стартует с одной монетой, по всем остальным параметрам повторяет Исаака">
+                    <img src="https://images.steamusercontent.com/ugc/317873914263305434/EC90C05CF439003E001134687235455D9F03DC13/" alt="Айзек">
+                    <h3 class="text-highlight">Зе лост</h3>
+                    <p>біг скил</p>
+                </div>
+                <div class="character-card" data-stats="HP: 1 and 2(black), Speed: 1.0, Damage: 3.5, Tears: 2.73" data-description="Особенность Лилит заключается в том, что она не имеет собственной атаки, но использует спутников. Главным её спутником является Инкуб, который присутствует у Лилит с самого начала забега, что позволяет ему находится самым первым в «паровозе» спутников. ">
+                    <img src="https://images.steamusercontent.com/ugc/295356465621297278/A6B32E4E92954C9D304BF39029BB59530DF52CC1/" alt="Айзек">
+                    <h3 class="text-highlight">Лилит</h3>
+                    <p>Сестра азазеля</p>
+                </div>
+                <div class="character-card" data-stats="HP: 2(Money), Speed: 0.9, Damage: 4.2, Tears: 1.06" data-description="    Стреляет тройным выстрелом, аналогично эффекту артефакта Внутренний глазВнутренний глаз.
+    Изначально имеет 2 контейнера здоровья в виде монет и может получить не более Контент убранный в DLC: Repentance2 / Контент, добавленный в DLC: Repentance 3 контейнеров в ходе забега. Артефакты и Пилюли на увеличение здоровья сверх лимита работать не будут.
+    ">
+                    <img src="https://images.steamusercontent.com/ugc/295356465621401858/F839F702AFB059919459AB4835C6626CB1618784/" alt="Айзек">
+                    <h3 class="text-highlight">Хранитель</h3>
+                    <p>Збалансований та надійний</p>
+                </div>
+                <div class="character-card" data-stats="HP: 2(bone) and 1(blue), Speed: 1.0 * 1.30, Damage: 5.25, Tears: 2.73" data-description="Начинает игру с артефактом ПустотаПустота. Способен поглощать активные предметы, давая возможность накопления их эффектов, а также пассивные, при поглощении которых случайно повышаются характеристики персонажа. ">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/e/e1/Rep_%D0%90%D0%BF%D0%BE%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD.png/revision/latest?cb=20210405214247&path-prefix=ru" alt="Айзек">
+                    <h3 class="text-highlight">Аполлион</h3>
+                    <p>Хороші стати</p>
+                </div>
+                <div class="character-card" data-stats="HP: 3, Speed: 1.0, Damage: 3.5, Tears: 2.73" data-description="В отличие от остальных персонажей, Забытый использует ближний бой. Имеет два режима, переключение между которыми осуществляется нажатием Ctrl либо RT \ R2: ">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/d/d6/Rep_%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D1%8B%D0%B9.png/revision/latest?cb=20210405214848&path-prefix=ru" alt="Айзек">
+                    <h3 class="text-highlight">Забутий</h3>
+                    <p>Играбельний персонаж</p>
+                </div>
+                <div class="character-card" data-stats="HP: 3, Speed: 1.0, Damage: 2.7*3.75, Tears: 3.00" data-description="Персонаж, который может иметь только красные сердца. При подборе Сине или Чёрное сердца они станут зарядами души. Один за каждую половину сердца. Количество данных зарядов показывается на игровом интерфейсе под количеством ключей.">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/7/7c/%D0%92%D0%B8%D1%84%D0%B0%D0%BD%D0%B8%D1%8F.png/revision/latest?cb=20210401112509&path-prefix=ru" alt="Айзек">
+                    <h3 class="text-highlight">,Бетани</h3>
+                    <p>БІЛЬШИЙ ШАНС НА АНГЕЛЬСЬКУ РУМУ</p>
+                </div>
+                <div class="character-card" data-stats="HP: 3, Speed: 1.0, Damage: 3.5, Tears: 2.73" data-description="Персонажи с уникальной механикой.
+                Имеют общие расходники и одинаковую скорость передвижения, состоящую из среднего арифметического скоростей обоих персонажей. В остальном полностью независимы друг от друга (каждый имеет своё здоровье, артефакты и слоты под карты/пилюли).
+Смерть одного персонажа приведет к смерти другого, заканчивая забег.">                                      
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/a/a7/%D0%98%D0%B0%D0%BA%D0%BE%D0%B2_%D0%B8_%D0%98%D1%81%D0%B0%D0%B2.png/revision/latest?cb=20211202041203&path-prefix=ru" alt="Айзек">
+                    <h3 class="text-highlight">Иаков и Исав</h3>
+                    <p>Неиграбельно</p>
+            </div>
+
+                
+            </div>
+        </section>
+
+        <section id="items">
+            <h2 class="highlight-underline text-highlight">Популярні Предмети</h2>
+            <div class="items-container">
+
+                <div class="item" data-description="Замінює сльози на потужний лазерний промінь крові. Заряджається утриманням кнопки стрільби." data-stats="Damage: x2.0, Charge time: 1 second">
+                    <img src="https://images.cults3d.com/bwGr4QWAv7alAObGZuJIsNhp0Ys=/516x516/filters:no_upscale()/https://fbi.cults3d.com/uploaders/31804928/illustration-file/4f98d742-6365-4243-978a-501e93393cbb/Brimstone.png" alt="Брімстоун">
+                    <h3 class="text-highlight">Брімстоун</h3>
+                </div>
+
+                <div class="item" data-description="Значно збільшує урон, але зменшує швидкість стрільби. Сльози стають величезними." data-stats="Damage: x2.0, Tears: -0.5, Size up">
+                    <img src="https://fbi.cults3d.com/uploaders/31804928/illustration-file/a9e66ed9-8c81-4840-892c-368843de7cae/Polyphemus.png" alt="Поліфем">
+                    <h3 class="text-highlight">Поліфем</h3>
+                </div>
+
+                <div class="item" data-description="Даёт 1-6 подбираемых предметов.
+Артефакты больше не привязаны к определённому местоположению. То есть артефакты из Комната дьявола Комнаты дьявола могут встретиться в Комната сокровищ Комнате сокровищ и т.д" data-stats="Нічого не дає">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/d/d1/402collectibles.png/revision/latest?cb=20151101133439&path-prefix=ru" alt="Вавилонська блудниця">
+                    <h3 class="text-highlight">Хаос</h3>
+                </div>
+
+                 <div class="item" data-description="После босса гарантированно появляется Комната дьявола Комната дьявола или Комната ангела Комната ангела (кроме 1 этажа и этажей после Утроба Утробы 2/Матка Матки 2/Рубцовая матка Рубцовой матки)." data-stats="">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/a/a0/Objeto_Cabeza_de_cabra.png/revision/latest/scale-to-width/360?cb=20210304050807&path-prefix=es" alt="Поліфем">
+                    <h3 class="text-highlight">Голова козла</h3>
+                </div>
+
+                <div class="item"  data-description="У персонажа появляется шанс выстрелить особой слезой, которая при попадании во врага: приклеивается к противнику, раздувается и взрывается.Сила взрыва составляет 60 единиц урона + урон персонажа." data-stats="Нічого не дає">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/1/1d/Objeto_Explosivo.png/revision/latest/thumbnail/width/360/height/360?cb=20210304050740&path-prefix=es" alt="Поліфем">
+                    <h3 class="text-highlight">Взривчатко</h3>
+                </div>
+
+                <div class="item" data-description="
+
+    Даёт 2 Синее сердце.
+    Пока все Красное сердцеКрасные или Костяное сердцеКостяные контейнеры здоровья заполнены, персонаж получает:
+        х2 Урон урона.
+        Контент убранный в DLC: Repentance+5.25 Дальность дальности.
+            Контент, добавленный в DLC: Repentance +1.50 Дальность дальности.
+        +0.5 высота слезы.
+        -0.3 Скорость выстрела скорости слезы.
+    При получении урона бонус сбрасывается до перехода в следующую комнату.
+    Персонажи не имеющих контейнеров для красных сердец получают бонус постоянно. Исключение - получение урона по сердцу в золотой рамке. Бонус также восстанавливается при смене комнаты." data-stats="HP +2(Blue), Damage x2.0, Range +5.25, Tear Height +0.5, Tear Rate -0.3">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/c/c2/Objeto_Corona_de_la_luz.png/revision/latest/thumbnail/width/360/height/360?cb=20210304050644&path-prefix=es">
+                    <h3 class="text-highlight">Корона света</h3> 
+                </div>
+                <div class="item" data-description="Значно збільшує урон, але зменшує швидкість стрільби. Сльози стають величезними." data-stats="HP +2">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/c/c0/Objeto_Cubo_de_manteca.png/revision/latest/scale-to-width/360?cb=20210304050607&path-prefix=es">
+                    <h3 class="text-highlight">Ведро сала</h3> 
+            </div>
+            <div class="item" data-description="
+
+    Даёт три Чёрных сердца.
+    +1 к Урон урону." data-stats="HP +3(Black), Damage +1">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/3/36/Objeto_Manto_Ceremonial.png/revision/latest/scale-to-width/360?cb=20210304050623&path-prefix=es">
+                    <h3 class="text-highlight">Церемониальная роба </h3> 
+            </div>
+            <div class="item" data-description="
+    При получении каждой монеты, урон будет увеличиваться на 0,04.
+    25 монет даст +1 урона.
+    99 монет даст +3,96 урона.
+    Контент, добавленный в DLC: Repentance 999 монет даст +39,96 урона.
+" data-stats="">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/3/35/Objeto_Dinero_%3D_poder.png/revision/latest/scale-to-width/360?cb=20210304051656&path-prefix=es">
+                    <h3 class="text-highlight">Деньги = Сила</h3> 
+            </div>
+            <div class="item" data-description="1 к Урон урону.
++20% к шансу появления Комната дьявола комнаты дьявола или Комната ангела комнаты ангела." data-stats="Damage +1">
+                    <img src="https://static.wikia.nocookie.net/bindingofisaac/images/2/29/Objeto_Pent%C3%A1culo.png/revision/latest/scale-to-width/360?cb=20210304051731&path-prefix=es">
+                    <h3 class="text-highlight">Пентаграмма</h3> 
+            </div>
+
+            </div>    
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <img id="modalImage" src="" alt="">
+            <div id="modalDescription"></div>
+            <div id="modalStats"></div>
+        </div>
+    </div>
+
+    <footer>
+        <img src="https://media.tenor.com/BJTO9WMaI38AAAAi/binding-of-isaac-isaac.gif">
+        <p> Cтворено фанатом The Binding of Isaac</p>
+    </footer>
+
+    <script src="../static/js/script.js"></script>
+</body>
+</html>
